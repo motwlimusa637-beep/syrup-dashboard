@@ -1,0 +1,16 @@
+{
+  "name": "project-syrup",
+  "version": "2.0.0",
+  "type": "module",
+  "description": "Project Syrup — AI-Powered Fleet Fuel Optimization for Saudi Arabia",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "express": "^4.21.0",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.26.0"
+  }
+}

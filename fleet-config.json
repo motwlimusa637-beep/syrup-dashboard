@@ -1,0 +1,3826 @@
+{
+  "settings": {
+    "idleThresholdSeconds": 120,
+    "cooldownMinutes": 15,
+    "fuelPricePerLiter": 1.79,
+    "extremeHeatThreshold": 45,
+    "heatGraceMinutes": 5,
+    "loadingZoneMaxMinutes": 20,
+    "telemetryIntervalMs": 2000,
+    "sseHeartbeatMs": 10000,
+    "timezone": "Asia/Riyadh",
+    "utcOffset": 3,
+    "syrup_cut_percent": 25,
+    "co2_per_liter": 2.68
+  },
+  "trucks": [
+    {
+      "id": "TR-001",
+      "plate": "أ ب ج 1234",
+      "driver": "عبدالله الغامدي",
+      "driverEn": "Abdullah Al-Ghamdi",
+      "phone": "+966501234001",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000001",
+      "standard_bfi": 35,
+      "measured_bfi": 33,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Dammam",
+        "nameAr": "الرياض → الدمام",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Rest Stop"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-002",
+      "plate": "د ه و 5678",
+      "driver": "محمد القحطاني",
+      "driverEn": "Mohammed Al-Qahtani",
+      "phone": "+966501234002",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000002",
+      "standard_bfi": 40,
+      "measured_bfi": 38,
+      "industry_bfi": 42,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Mecca",
+        "nameAr": "جدة → مكة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Port"
+          },
+          {
+            "lat": 21.43,
+            "lng": 39.35,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-003",
+      "plate": "ز ح ط 9012",
+      "driver": "خالد العتيبي",
+      "driverEn": "Khalid Al-Otaibi",
+      "phone": "+966501234003",
+      "language": "en",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000003",
+      "standard_bfi": 45,
+      "measured_bfi": 42,
+      "industry_bfi": 48,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Jeddah",
+        "nameAr": "الرياض → جدة",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Hub"
+          },
+          {
+            "lat": 23.8859,
+            "lng": 45.0792,
+            "label": "Al Dawadmi"
+          },
+          {
+            "lat": 22.3,
+            "lng": 42,
+            "label": "Taif Junction"
+          },
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-004",
+      "plate": "ي ك ل 3456",
+      "driver": "فهد الشمري",
+      "driverEn": "Fahd Al-Shammari",
+      "phone": "+966501234004",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000004",
+      "standard_bfi": 34,
+      "measured_bfi": 32,
+      "industry_bfi": 38,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Dammam → Jubail",
+        "nameAr": "الدمام → الجبيل",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.8,
+            "lng": 49.95,
+            "label": "Ras Tanura"
+          },
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-005",
+      "plate": "م ن س 7890",
+      "driver": "سعد الدوسري",
+      "driverEn": "Saad Al-Dosari",
+      "phone": "+966501234005",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000005",
+      "standard_bfi": 36,
+      "measured_bfi": 34,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Qassim",
+        "nameAr": "الرياض → القصيم",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh North"
+          },
+          {
+            "lat": 25.5,
+            "lng": 46.1,
+            "label": "Majmaah"
+          },
+          {
+            "lat": 26.326,
+            "lng": 43.975,
+            "label": "Buraydah Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-006",
+      "plate": "ع ف ص 2345",
+      "driver": "Ahmad Hassan",
+      "driverEn": "Ahmad Hassan",
+      "phone": "+966501234006",
+      "language": "en",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000006",
+      "standard_bfi": 42,
+      "measured_bfi": 39,
+      "industry_bfi": 44,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Medina",
+        "nameAr": "جدة → المدينة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Hub"
+          },
+          {
+            "lat": 22.3,
+            "lng": 39.1,
+            "label": "Rabigh"
+          },
+          {
+            "lat": 23.5,
+            "lng": 39.5,
+            "label": "Yanbu Junction"
+          },
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-007",
+      "plate": "ق ر ش 6789",
+      "driver": "عمر المطيري",
+      "driverEn": "Omar Al-Mutairi",
+      "phone": "+966501234007",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000007",
+      "standard_bfi": 46,
+      "measured_bfi": 43,
+      "industry_bfi": 50,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Riyadh → Khamis Mushait",
+        "nameAr": "الرياض → خميس مشيط",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh South"
+          },
+          {
+            "lat": 23,
+            "lng": 45.5,
+            "label": "Wadi Al-Dawasir"
+          },
+          {
+            "lat": 20.5,
+            "lng": 44,
+            "label": "Bishah"
+          },
+          {
+            "lat": 18.3065,
+            "lng": 42.7457,
+            "label": "Khamis Mushait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-008",
+      "plate": "ت ث خ 0123",
+      "driver": "يوسف الحربي",
+      "driverEn": "Yousef Al-Harbi",
+      "phone": "+966501234008",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000008",
+      "standard_bfi": 35,
+      "measured_bfi": 33,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Riyadh",
+        "nameAr": "الدمام → الرياض",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Hofuf"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-009",
+      "plate": "و غ خ 1445",
+      "driver": "فواز المعبدي",
+      "driverEn": "Fawaz Al-Maabadi",
+      "phone": "+966501234009",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000009",
+      "standard_bfi": 46,
+      "measured_bfi": 43,
+      "industry_bfi": 50,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Tabuk",
+        "nameAr": "الرياض → تبوك",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Central"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Hail Checkpoint"
+          },
+          {
+            "lat": 27.5,
+            "lng": 41.7,
+            "label": "Hail City"
+          },
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-010",
+      "plate": "د ي ن 5837",
+      "driver": "عبدالعزيز الشريف",
+      "driverEn": "Abdulaziz Al-Sharif",
+      "phone": "+966501234010",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000010",
+      "standard_bfi": 33,
+      "measured_bfi": 31,
+      "industry_bfi": 38,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Jeddah → Jizan",
+        "nameAr": "جدة → جيزان",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah South"
+          },
+          {
+            "lat": 20,
+            "lng": 40.5,
+            "label": "Al Qunfudhah"
+          },
+          {
+            "lat": 18.5,
+            "lng": 41.5,
+            "label": "Sabya"
+          },
+          {
+            "lat": 16.8892,
+            "lng": 42.5611,
+            "label": "Jizan Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-011",
+      "plate": "ذ ع ط 5123",
+      "driver": "فيصل الباهلي",
+      "driverEn": "Faisal Al-Bahli",
+      "phone": "+966501234011",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000011",
+      "standard_bfi": 40,
+      "measured_bfi": 38,
+      "industry_bfi": 44,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Hofuf",
+        "nameAr": "الدمام → الهفوف",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Gate"
+          },
+          {
+            "lat": 25.8,
+            "lng": 49.6,
+            "label": "Abqaiq"
+          },
+          {
+            "lat": 25.3484,
+            "lng": 49.5856,
+            "label": "Hofuf Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-012",
+      "plate": "ب ص ر 9203",
+      "driver": "غسان الوادعي",
+      "driverEn": "Ghassan Al-Wadai",
+      "phone": "+966501234012",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000012",
+      "standard_bfi": 43,
+      "measured_bfi": 40,
+      "industry_bfi": 51,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Hail",
+        "nameAr": "الرياض → حائل",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh NW"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Midpoint"
+          },
+          {
+            "lat": 27.5214,
+            "lng": 41.6909,
+            "label": "Hail Industrial"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-013",
+      "plate": "م ط ف 8395",
+      "driver": "طلال الكثيري",
+      "driverEn": "Talal Al-Kathiri",
+      "phone": "+966501234013",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000013",
+      "standard_bfi": 35,
+      "measured_bfi": 33,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Mecca → Taif",
+        "nameAr": "مكة → الطائف",
+        "waypoints": [
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Gate"
+          },
+          {
+            "lat": 21.5,
+            "lng": 40.3,
+            "label": "Mountain Pass"
+          },
+          {
+            "lat": 21.2703,
+            "lng": 40.4158,
+            "label": "Taif City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-014",
+      "plate": "ط ش ه 1598",
+      "driver": "رامي الخثعمي",
+      "driverEn": "Rami Al-Khathami",
+      "phone": "+966501234014",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000014",
+      "standard_bfi": 42,
+      "measured_bfi": 40,
+      "industry_bfi": 43,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Medina → Yanbu",
+        "nameAr": "المدينة → ينبع",
+        "waypoints": [
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          },
+          {
+            "lat": 24,
+            "lng": 38.5,
+            "label": "Badr Junction"
+          },
+          {
+            "lat": 24.0895,
+            "lng": 38.0618,
+            "label": "Yanbu Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-015",
+      "plate": "ص ش ص 4518",
+      "driver": "عبدالرحمن العلوي",
+      "driverEn": "Abdulrahman Al-Alawi",
+      "phone": "+966501234015",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000015",
+      "standard_bfi": 45,
+      "measured_bfi": 42,
+      "industry_bfi": 47,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Tabuk → NEOM",
+        "nameAr": "تبوك → نيوم",
+        "waypoints": [
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Hub"
+          },
+          {
+            "lat": 28,
+            "lng": 35.5,
+            "label": "Coastal Road"
+          },
+          {
+            "lat": 27.95,
+            "lng": 35.3,
+            "label": "NEOM Gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-016",
+      "plate": "ت ك ب 8272",
+      "driver": "رائد العقيلي",
+      "driverEn": "Raed Al-Aqeeli",
+      "phone": "+966501234016",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000016",
+      "standard_bfi": 34,
+      "measured_bfi": 32,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jubail → Dammam",
+        "nameAr": "الجبيل → الدمام",
+        "waypoints": [
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial"
+          },
+          {
+            "lat": 26.6,
+            "lng": 49.8,
+            "label": "Midway"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-017",
+      "plate": "ش ط ج 2159",
+      "driver": "عمار العيسى",
+      "driverEn": "Ammar Al-Eisa",
+      "phone": "+966501234017",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000017",
+      "standard_bfi": 39,
+      "measured_bfi": 37,
+      "industry_bfi": 42,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Al Kharj",
+        "nameAr": "الرياض → الخرج",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh SE"
+          },
+          {
+            "lat": 24.2,
+            "lng": 47,
+            "label": "Highway"
+          },
+          {
+            "lat": 24.15,
+            "lng": 47.3,
+            "label": "Al Kharj Hub"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-018",
+      "plate": "ه ب ل 1882",
+      "driver": "محمود السلمي",
+      "driverEn": "Mahmoud Al-Sulami",
+      "phone": "+966501234018",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000018",
+      "standard_bfi": 44,
+      "measured_bfi": 41,
+      "industry_bfi": 51,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Taif",
+        "nameAr": "جدة → الطائف",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah East"
+          },
+          {
+            "lat": 21.4,
+            "lng": 40,
+            "label": "Hada Pass"
+          },
+          {
+            "lat": 21.2703,
+            "lng": 40.4158,
+            "label": "Taif Gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-019",
+      "plate": "ز ظ ذ 2124",
+      "driver": "حمود السيف",
+      "driverEn": "Hamoud Al-Saif",
+      "phone": "+966501234019",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000019",
+      "standard_bfi": 33,
+      "measured_bfi": 31,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Dammam",
+        "nameAr": "الرياض → الدمام",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Rest Stop"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-020",
+      "plate": "ت ز ب 2649",
+      "driver": "نبيل البركاتي",
+      "driverEn": "Nabil Al-Barakati",
+      "phone": "+966501234020",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000020",
+      "standard_bfi": 39,
+      "measured_bfi": 37,
+      "industry_bfi": 43,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Mecca",
+        "nameAr": "جدة → مكة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Port"
+          },
+          {
+            "lat": 21.43,
+            "lng": 39.35,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-021",
+      "plate": "غ ه ف 2890",
+      "driver": "جمال المزيني",
+      "driverEn": "Jamal Al-Muzaini",
+      "phone": "+966501234021",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000021",
+      "standard_bfi": 47,
+      "measured_bfi": 44,
+      "industry_bfi": 50,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Jeddah",
+        "nameAr": "الرياض → جدة",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Hub"
+          },
+          {
+            "lat": 23.8859,
+            "lng": 45.0792,
+            "label": "Al Dawadmi"
+          },
+          {
+            "lat": 22.3,
+            "lng": 42,
+            "label": "Taif Junction"
+          },
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-022",
+      "plate": "ض ق ر 9281",
+      "driver": "سامي العسيري",
+      "driverEn": "Sami Al-Asiri",
+      "phone": "+966501234022",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000022",
+      "standard_bfi": 36,
+      "measured_bfi": 34,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Jubail",
+        "nameAr": "الدمام → الجبيل",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.8,
+            "lng": 49.95,
+            "label": "Ras Tanura"
+          },
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-023",
+      "plate": "ت ي ذ 6977",
+      "driver": "عمر الصاعدي",
+      "driverEn": "Omar Al-Saedi",
+      "phone": "+966501234023",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000023",
+      "standard_bfi": 43,
+      "measured_bfi": 41,
+      "industry_bfi": 44,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Qassim",
+        "nameAr": "الرياض → القصيم",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh North"
+          },
+          {
+            "lat": 25.5,
+            "lng": 46.1,
+            "label": "Majmaah"
+          },
+          {
+            "lat": 26.326,
+            "lng": 43.975,
+            "label": "Buraydah Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-024",
+      "plate": "ي ف أ 6515",
+      "driver": "حسين الحازمي",
+      "driverEn": "Hussein Al-Hazmi",
+      "phone": "+966501234024",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000024",
+      "standard_bfi": 43,
+      "measured_bfi": 40,
+      "industry_bfi": 50,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Medina",
+        "nameAr": "جدة → المدينة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Hub"
+          },
+          {
+            "lat": 22.3,
+            "lng": 39.1,
+            "label": "Rabigh"
+          },
+          {
+            "lat": 23.5,
+            "lng": 39.5,
+            "label": "Yanbu Junction"
+          },
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-025",
+      "plate": "ه ج ز 2397",
+      "driver": "بندر الحقباني",
+      "driverEn": "Bandar Al-Haqbani",
+      "phone": "+966501234025",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000025",
+      "standard_bfi": 36,
+      "measured_bfi": 34,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Khamis Mushait",
+        "nameAr": "الرياض → خميس مشيط",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh South"
+          },
+          {
+            "lat": 23,
+            "lng": 45.5,
+            "label": "Wadi Al-Dawasir"
+          },
+          {
+            "lat": 20.5,
+            "lng": 44,
+            "label": "Bishah"
+          },
+          {
+            "lat": 18.3065,
+            "lng": 42.7457,
+            "label": "Khamis Mushait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-026",
+      "plate": "ش م ز 1867",
+      "driver": "قاسم الفيفي",
+      "driverEn": "Qasem Al-Faifi",
+      "phone": "+966501234026",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000026",
+      "standard_bfi": 42,
+      "measured_bfi": 40,
+      "industry_bfi": 42,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Dammam → Riyadh",
+        "nameAr": "الدمام → الرياض",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Hofuf"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-027",
+      "plate": "ق ع ش 2924",
+      "driver": "سعود النفيعي",
+      "driverEn": "Saud Al-Nufaie",
+      "phone": "+966501234027",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000027",
+      "standard_bfi": 47,
+      "measured_bfi": 44,
+      "industry_bfi": 49,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Tabuk",
+        "nameAr": "الرياض → تبوك",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Central"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Hail Checkpoint"
+          },
+          {
+            "lat": 27.5,
+            "lng": 41.7,
+            "label": "Hail City"
+          },
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-028",
+      "plate": "ك ص ح 3324",
+      "driver": "علي الفهد",
+      "driverEn": "Ali Al-Fahd",
+      "phone": "+966501234028",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000028",
+      "standard_bfi": 34,
+      "measured_bfi": 32,
+      "industry_bfi": 37,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Jeddah → Jizan",
+        "nameAr": "جدة → جيزان",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah South"
+          },
+          {
+            "lat": 20,
+            "lng": 40.5,
+            "label": "Al Qunfudhah"
+          },
+          {
+            "lat": 18.5,
+            "lng": 41.5,
+            "label": "Sabya"
+          },
+          {
+            "lat": 16.8892,
+            "lng": 42.5611,
+            "label": "Jizan Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-029",
+      "plate": "ر ظ س 5055",
+      "driver": "طارق المحمدي",
+      "driverEn": "Tariq Al-Mohammadi",
+      "phone": "+966501234029",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000029",
+      "standard_bfi": 41,
+      "measured_bfi": 39,
+      "industry_bfi": 45,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Hofuf",
+        "nameAr": "الدمام → الهفوف",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Gate"
+          },
+          {
+            "lat": 25.8,
+            "lng": 49.6,
+            "label": "Abqaiq"
+          },
+          {
+            "lat": 25.3484,
+            "lng": 49.5856,
+            "label": "Hofuf Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-030",
+      "plate": "ث ج ش 1032",
+      "driver": "ناصر الثبيتي",
+      "driverEn": "Nasser Al-Thubaiti",
+      "phone": "+966501234030",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000030",
+      "standard_bfi": 43,
+      "measured_bfi": 40,
+      "industry_bfi": 49,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Hail",
+        "nameAr": "الرياض → حائل",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh NW"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Midpoint"
+          },
+          {
+            "lat": 27.5214,
+            "lng": 41.6909,
+            "label": "Hail Industrial"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-031",
+      "plate": "ص د ز 6818",
+      "driver": "صخر الجعيد",
+      "driverEn": "Sakhr Al-Juaid",
+      "phone": "+966501234031",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000031",
+      "standard_bfi": 35,
+      "measured_bfi": 33,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Mecca → Taif",
+        "nameAr": "مكة → الطائف",
+        "waypoints": [
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Gate"
+          },
+          {
+            "lat": 21.5,
+            "lng": 40.3,
+            "label": "Mountain Pass"
+          },
+          {
+            "lat": 21.2703,
+            "lng": 40.4158,
+            "label": "Taif City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-032",
+      "plate": "ث ذ س 1232",
+      "driver": "مهند اللحياني",
+      "driverEn": "Muhannad Al-Lahyani",
+      "phone": "+966501234032",
+      "language": "en",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000032",
+      "standard_bfi": 41,
+      "measured_bfi": 39,
+      "industry_bfi": 43,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Medina → Yanbu",
+        "nameAr": "المدينة → ينبع",
+        "waypoints": [
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          },
+          {
+            "lat": 24,
+            "lng": 38.5,
+            "label": "Badr Junction"
+          },
+          {
+            "lat": 24.0895,
+            "lng": 38.0618,
+            "label": "Yanbu Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-033",
+      "plate": "ظ ك ر 8988",
+      "driver": "خالد العنزي",
+      "driverEn": "Khaled Al-Anzi",
+      "phone": "+966501234033",
+      "language": "en",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000033",
+      "standard_bfi": 43,
+      "measured_bfi": 40,
+      "industry_bfi": 50,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Tabuk → NEOM",
+        "nameAr": "تبوك → نيوم",
+        "waypoints": [
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Hub"
+          },
+          {
+            "lat": 28,
+            "lng": 35.5,
+            "label": "Coastal Road"
+          },
+          {
+            "lat": 27.95,
+            "lng": 35.3,
+            "label": "NEOM Gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-034",
+      "plate": "ذ ض ع 4845",
+      "driver": "إياد المهنا",
+      "driverEn": "Iyad Al-Muhanna",
+      "phone": "+966501234034",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000034",
+      "standard_bfi": 36,
+      "measured_bfi": 34,
+      "industry_bfi": 39,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jubail → Dammam",
+        "nameAr": "الجبيل → الدمام",
+        "waypoints": [
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial"
+          },
+          {
+            "lat": 26.6,
+            "lng": 49.8,
+            "label": "Midway"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-035",
+      "plate": "أ ك ث 4571",
+      "driver": "عادل الوقداني",
+      "driverEn": "Adel Al-Waqdani",
+      "phone": "+966501234035",
+      "language": "en",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000035",
+      "standard_bfi": 38,
+      "measured_bfi": 36,
+      "industry_bfi": 44,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Al Kharj",
+        "nameAr": "الرياض → الخرج",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh SE"
+          },
+          {
+            "lat": 24.2,
+            "lng": 47,
+            "label": "Highway"
+          },
+          {
+            "lat": 24.15,
+            "lng": 47.3,
+            "label": "Al Kharj Hub"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-036",
+      "plate": "د و ي 7094",
+      "driver": "يزيد السهلي",
+      "driverEn": "Yazeed Al-Sahli",
+      "phone": "+966501234036",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000036",
+      "standard_bfi": 43,
+      "measured_bfi": 40,
+      "industry_bfi": 51,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Taif",
+        "nameAr": "جدة → الطائف",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah East"
+          },
+          {
+            "lat": 21.4,
+            "lng": 40,
+            "label": "Hada Pass"
+          },
+          {
+            "lat": 21.2703,
+            "lng": 40.4158,
+            "label": "Taif Gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-037",
+      "plate": "ث ح ك 8179",
+      "driver": "أيمن العجمي",
+      "driverEn": "Ayman Al-Ajmi",
+      "phone": "+966501234037",
+      "language": "en",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000037",
+      "standard_bfi": 36,
+      "measured_bfi": 34,
+      "industry_bfi": 37,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Riyadh → Dammam",
+        "nameAr": "الرياض → الدمام",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Rest Stop"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-038",
+      "plate": "ت غ ث 3120",
+      "driver": "داوود البشري",
+      "driverEn": "Dawood Al-Bishri",
+      "phone": "+966501234038",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000038",
+      "standard_bfi": 38,
+      "measured_bfi": 36,
+      "industry_bfi": 43,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Mecca",
+        "nameAr": "جدة → مكة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Port"
+          },
+          {
+            "lat": 21.43,
+            "lng": 39.35,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-039",
+      "plate": "م غ ز 5457",
+      "driver": "سعيد المرشدي",
+      "driverEn": "Saeed Al-Murshidi",
+      "phone": "+966501234039",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000039",
+      "standard_bfi": 45,
+      "measured_bfi": 42,
+      "industry_bfi": 51,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Jeddah",
+        "nameAr": "الرياض → جدة",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Hub"
+          },
+          {
+            "lat": 23.8859,
+            "lng": 45.0792,
+            "label": "Al Dawadmi"
+          },
+          {
+            "lat": 22.3,
+            "lng": 42,
+            "label": "Taif Junction"
+          },
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-040",
+      "plate": "ذ ص ب 2760",
+      "driver": "كريم الحربي",
+      "driverEn": "Kareem Al-Harbi",
+      "phone": "+966501234040",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000040",
+      "standard_bfi": 33,
+      "measured_bfi": 31,
+      "industry_bfi": 37,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Dammam → Jubail",
+        "nameAr": "الدمام → الجبيل",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.8,
+            "lng": 49.95,
+            "label": "Ras Tanura"
+          },
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-041",
+      "plate": "ظ و ه 9697",
+      "driver": "حمزة الغزالي",
+      "driverEn": "Hamza Al-Ghazali",
+      "phone": "+966501234041",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000041",
+      "standard_bfi": 43,
+      "measured_bfi": 41,
+      "industry_bfi": 43,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Qassim",
+        "nameAr": "الرياض → القصيم",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh North"
+          },
+          {
+            "lat": 25.5,
+            "lng": 46.1,
+            "label": "Majmaah"
+          },
+          {
+            "lat": 26.326,
+            "lng": 43.975,
+            "label": "Buraydah Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-042",
+      "plate": "ض ز ش 2598",
+      "driver": "ضاري العبيد",
+      "driverEn": "Dhari Al-Obaid",
+      "phone": "+966501234042",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000042",
+      "standard_bfi": 46,
+      "measured_bfi": 43,
+      "industry_bfi": 48,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Medina",
+        "nameAr": "جدة → المدينة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Hub"
+          },
+          {
+            "lat": 22.3,
+            "lng": 39.1,
+            "label": "Rabigh"
+          },
+          {
+            "lat": 23.5,
+            "lng": 39.5,
+            "label": "Yanbu Junction"
+          },
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-043",
+      "plate": "ه ر ص 8083",
+      "driver": "راشد المطيري",
+      "driverEn": "Rashed Al-Mutairi",
+      "phone": "+966501234043",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000043",
+      "standard_bfi": 35,
+      "measured_bfi": 33,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Khamis Mushait",
+        "nameAr": "الرياض → خميس مشيط",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh South"
+          },
+          {
+            "lat": 23,
+            "lng": 45.5,
+            "label": "Wadi Al-Dawasir"
+          },
+          {
+            "lat": 20.5,
+            "lng": 44,
+            "label": "Bishah"
+          },
+          {
+            "lat": 18.3065,
+            "lng": 42.7457,
+            "label": "Khamis Mushait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-044",
+      "plate": "أ أ ي 5764",
+      "driver": "سلطان الغامدي",
+      "driverEn": "Sultan Al-Ghamdi",
+      "phone": "+966501234044",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000044",
+      "standard_bfi": 40,
+      "measured_bfi": 38,
+      "industry_bfi": 44,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Riyadh",
+        "nameAr": "الدمام → الرياض",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Hofuf"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-045",
+      "plate": "ن ح و 8318",
+      "driver": "إبراهيم النخلي",
+      "driverEn": "Ibrahim Al-Nakhli",
+      "phone": "+966501234045",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000045",
+      "standard_bfi": 46,
+      "measured_bfi": 43,
+      "industry_bfi": 51,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Tabuk",
+        "nameAr": "الرياض → تبوك",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Central"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Hail Checkpoint"
+          },
+          {
+            "lat": 27.5,
+            "lng": 41.7,
+            "label": "Hail City"
+          },
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-046",
+      "plate": "ص ه غ 5019",
+      "driver": "مروان الخميس",
+      "driverEn": "Marwan Al-Khamis",
+      "phone": "+966501234046",
+      "language": "en",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000046",
+      "standard_bfi": 34,
+      "measured_bfi": 32,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Jizan",
+        "nameAr": "جدة → جيزان",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah South"
+          },
+          {
+            "lat": 20,
+            "lng": 40.5,
+            "label": "Al Qunfudhah"
+          },
+          {
+            "lat": 18.5,
+            "lng": 41.5,
+            "label": "Sabya"
+          },
+          {
+            "lat": 16.8892,
+            "lng": 42.5611,
+            "label": "Jizan Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-047",
+      "plate": "ث ف ك 3986",
+      "driver": "حاتم المنصور",
+      "driverEn": "Hatem Al-Mansour",
+      "phone": "+966501234047",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000047",
+      "standard_bfi": 40,
+      "measured_bfi": 38,
+      "industry_bfi": 45,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Hofuf",
+        "nameAr": "الدمام → الهفوف",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Gate"
+          },
+          {
+            "lat": 25.8,
+            "lng": 49.6,
+            "label": "Abqaiq"
+          },
+          {
+            "lat": 25.3484,
+            "lng": 49.5856,
+            "label": "Hofuf Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-048",
+      "plate": "ص م أ 4842",
+      "driver": "صلاح المعمري",
+      "driverEn": "Salah Al-Maamari",
+      "phone": "+966501234048",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000048",
+      "standard_bfi": 44,
+      "measured_bfi": 41,
+      "industry_bfi": 51,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Hail",
+        "nameAr": "الرياض → حائل",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh NW"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Midpoint"
+          },
+          {
+            "lat": 27.5214,
+            "lng": 41.6909,
+            "label": "Hail Industrial"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-049",
+      "plate": "أ ر ت 2949",
+      "driver": "يوسف الشهري",
+      "driverEn": "Yousef Al-Shahri",
+      "phone": "+966501234049",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000049",
+      "standard_bfi": 33,
+      "measured_bfi": 31,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Mecca → Taif",
+        "nameAr": "مكة → الطائف",
+        "waypoints": [
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Gate"
+          },
+          {
+            "lat": 21.5,
+            "lng": 40.3,
+            "label": "Mountain Pass"
+          },
+          {
+            "lat": 21.2703,
+            "lng": 40.4158,
+            "label": "Taif City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-050",
+      "plate": "س ذ ص 4237",
+      "driver": "سيف اليافعي",
+      "driverEn": "Saif Al-Yafei",
+      "phone": "+966501234050",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000050",
+      "standard_bfi": 41,
+      "measured_bfi": 39,
+      "industry_bfi": 44,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Medina → Yanbu",
+        "nameAr": "المدينة → ينبع",
+        "waypoints": [
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          },
+          {
+            "lat": 24,
+            "lng": 38.5,
+            "label": "Badr Junction"
+          },
+          {
+            "lat": 24.0895,
+            "lng": 38.0618,
+            "label": "Yanbu Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-051",
+      "plate": "خ ش ت 1959",
+      "driver": "تميم الحكمي",
+      "driverEn": "Tamim Al-Hakmi",
+      "phone": "+966501234051",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000051",
+      "standard_bfi": 48,
+      "measured_bfi": 45,
+      "industry_bfi": 49,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Tabuk → NEOM",
+        "nameAr": "تبوك → نيوم",
+        "waypoints": [
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Hub"
+          },
+          {
+            "lat": 28,
+            "lng": 35.5,
+            "label": "Coastal Road"
+          },
+          {
+            "lat": 27.95,
+            "lng": 35.3,
+            "label": "NEOM Gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-052",
+      "plate": "ك ظ ذ 6116",
+      "driver": "صالح الطلحي",
+      "driverEn": "Saleh Al-Talhi",
+      "phone": "+966501234052",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000052",
+      "standard_bfi": 35,
+      "measured_bfi": 33,
+      "industry_bfi": 39,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jubail → Dammam",
+        "nameAr": "الجبيل → الدمام",
+        "waypoints": [
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial"
+          },
+          {
+            "lat": 26.6,
+            "lng": 49.8,
+            "label": "Midway"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-053",
+      "plate": "ز ه ش 3598",
+      "driver": "جاسم الحويطي",
+      "driverEn": "Jasem Al-Huwaiti",
+      "phone": "+966501234053",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000053",
+      "standard_bfi": 43,
+      "measured_bfi": 41,
+      "industry_bfi": 42,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Riyadh → Al Kharj",
+        "nameAr": "الرياض → الخرج",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh SE"
+          },
+          {
+            "lat": 24.2,
+            "lng": 47,
+            "label": "Highway"
+          },
+          {
+            "lat": 24.15,
+            "lng": 47.3,
+            "label": "Al Kharj Hub"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-054",
+      "plate": "ت ل ل 9387",
+      "driver": "بشير الزهراني",
+      "driverEn": "Bashir Al-Zahrani",
+      "phone": "+966501234054",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000054",
+      "standard_bfi": 47,
+      "measured_bfi": 44,
+      "industry_bfi": 48,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Jeddah → Taif",
+        "nameAr": "جدة → الطائف",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah East"
+          },
+          {
+            "lat": 21.4,
+            "lng": 40,
+            "label": "Hada Pass"
+          },
+          {
+            "lat": 21.2703,
+            "lng": 40.4158,
+            "label": "Taif Gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-055",
+      "plate": "ع ث ش 3055",
+      "driver": "ماجد الشمري",
+      "driverEn": "Majed Al-Shammari",
+      "phone": "+966501234055",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000055",
+      "standard_bfi": 34,
+      "measured_bfi": 32,
+      "industry_bfi": 39,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Dammam",
+        "nameAr": "الرياض → الدمام",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Rest Stop"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-056",
+      "plate": "ه ظ ن 3550",
+      "driver": "صقر البقمي",
+      "driverEn": "Saqr Al-Bugami",
+      "phone": "+966501234056",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000056",
+      "standard_bfi": 42,
+      "measured_bfi": 40,
+      "industry_bfi": 42,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Mecca",
+        "nameAr": "جدة → مكة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Port"
+          },
+          {
+            "lat": 21.43,
+            "lng": 39.35,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-057",
+      "plate": "س ع ز 8236",
+      "driver": "لطيف القحطاني",
+      "driverEn": "Lateef Al-Qahtani",
+      "phone": "+966501234057",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000057",
+      "standard_bfi": 47,
+      "measured_bfi": 44,
+      "industry_bfi": 47,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Jeddah",
+        "nameAr": "الرياض → جدة",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Hub"
+          },
+          {
+            "lat": 23.8859,
+            "lng": 45.0792,
+            "label": "Al Dawadmi"
+          },
+          {
+            "lat": 22.3,
+            "lng": 42,
+            "label": "Taif Junction"
+          },
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-058",
+      "plate": "ج ي و 5657",
+      "driver": "سالم العضياني",
+      "driverEn": "Salem Al-Adhyani",
+      "phone": "+966501234058",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000058",
+      "standard_bfi": 33,
+      "measured_bfi": 31,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Jubail",
+        "nameAr": "الدمام → الجبيل",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.8,
+            "lng": 49.95,
+            "label": "Ras Tanura"
+          },
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-059",
+      "plate": "غ ط ط 6014",
+      "driver": "زياد الجهني",
+      "driverEn": "Ziad Al-Juhani",
+      "phone": "+966501234059",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000059",
+      "standard_bfi": 43,
+      "measured_bfi": 41,
+      "industry_bfi": 45,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Qassim",
+        "nameAr": "الرياض → القصيم",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh North"
+          },
+          {
+            "lat": 25.5,
+            "lng": 46.1,
+            "label": "Majmaah"
+          },
+          {
+            "lat": 26.326,
+            "lng": 43.975,
+            "label": "Buraydah Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-060",
+      "plate": "ذ ج ي 7256",
+      "driver": "ريان العمري",
+      "driverEn": "Rayan Al-Omari",
+      "phone": "+966501234060",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000060",
+      "standard_bfi": 43,
+      "measured_bfi": 40,
+      "industry_bfi": 48,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Medina",
+        "nameAr": "جدة → المدينة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Hub"
+          },
+          {
+            "lat": 22.3,
+            "lng": 39.1,
+            "label": "Rabigh"
+          },
+          {
+            "lat": 23.5,
+            "lng": 39.5,
+            "label": "Yanbu Junction"
+          },
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-061",
+      "plate": "ح ب ق 6682",
+      "driver": "رشيد الدخيل",
+      "driverEn": "Rashid Al-Dakheel",
+      "phone": "+966501234061",
+      "language": "en",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000061",
+      "standard_bfi": 37,
+      "measured_bfi": 35,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Khamis Mushait",
+        "nameAr": "الرياض → خميس مشيط",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh South"
+          },
+          {
+            "lat": 23,
+            "lng": 45.5,
+            "label": "Wadi Al-Dawasir"
+          },
+          {
+            "lat": 20.5,
+            "lng": 44,
+            "label": "Bishah"
+          },
+          {
+            "lat": 18.3065,
+            "lng": 42.7457,
+            "label": "Khamis Mushait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-062",
+      "plate": "ق أ غ 3369",
+      "driver": "تركي الزبيدي",
+      "driverEn": "Turki Al-Zubaidi",
+      "phone": "+966501234062",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000062",
+      "standard_bfi": 39,
+      "measured_bfi": 37,
+      "industry_bfi": 43,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Riyadh",
+        "nameAr": "الدمام → الرياض",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Hofuf"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-063",
+      "plate": "ذ ط ث 4115",
+      "driver": "غانم الخالدي",
+      "driverEn": "Ghanem Al-Khalidi",
+      "phone": "+966501234063",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000063",
+      "standard_bfi": 46,
+      "measured_bfi": 43,
+      "industry_bfi": 49,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Tabuk",
+        "nameAr": "الرياض → تبوك",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Central"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Hail Checkpoint"
+          },
+          {
+            "lat": 27.5,
+            "lng": 41.7,
+            "label": "Hail City"
+          },
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-064",
+      "plate": "ض ح ع 1095",
+      "driver": "مبارك التميمي",
+      "driverEn": "Mubarak Al-Tamimi",
+      "phone": "+966501234064",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000064",
+      "standard_bfi": 34,
+      "measured_bfi": 32,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Jizan",
+        "nameAr": "جدة → جيزان",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah South"
+          },
+          {
+            "lat": 20,
+            "lng": 40.5,
+            "label": "Al Qunfudhah"
+          },
+          {
+            "lat": 18.5,
+            "lng": 41.5,
+            "label": "Sabya"
+          },
+          {
+            "lat": 16.8892,
+            "lng": 42.5611,
+            "label": "Jizan Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-065",
+      "plate": "ه م ج 5995",
+      "driver": "فهد الثقفي",
+      "driverEn": "Fahad Al-Thaqafi",
+      "phone": "+966501234065",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000065",
+      "standard_bfi": 41,
+      "measured_bfi": 39,
+      "industry_bfi": 43,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Hofuf",
+        "nameAr": "الدمام → الهفوف",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Gate"
+          },
+          {
+            "lat": 25.8,
+            "lng": 49.6,
+            "label": "Abqaiq"
+          },
+          {
+            "lat": 25.3484,
+            "lng": 49.5856,
+            "label": "Hofuf Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-066",
+      "plate": "ع ز ث 9117",
+      "driver": "باسم السفياني",
+      "driverEn": "Basem Al-Sufyani",
+      "phone": "+966501234066",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000066",
+      "standard_bfi": 47,
+      "measured_bfi": 44,
+      "industry_bfi": 48,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Hail",
+        "nameAr": "الرياض → حائل",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh NW"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Midpoint"
+          },
+          {
+            "lat": 27.5214,
+            "lng": 41.6909,
+            "label": "Hail Industrial"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-067",
+      "plate": "ص ض ش 2593",
+      "driver": "مصطفى الزايدي",
+      "driverEn": "Mustafa Al-Zaidi",
+      "phone": "+966501234067",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000067",
+      "standard_bfi": 34,
+      "measured_bfi": 32,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Mecca → Taif",
+        "nameAr": "مكة → الطائف",
+        "waypoints": [
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Gate"
+          },
+          {
+            "lat": 21.5,
+            "lng": 40.3,
+            "label": "Mountain Pass"
+          },
+          {
+            "lat": 21.2703,
+            "lng": 40.4158,
+            "label": "Taif City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-068",
+      "plate": "ص خ ح 6738",
+      "driver": "منصور الأسمري",
+      "driverEn": "Mansour Al-Asmari",
+      "phone": "+966501234068",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000068",
+      "standard_bfi": 43,
+      "measured_bfi": 41,
+      "industry_bfi": 44,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Medina → Yanbu",
+        "nameAr": "المدينة → ينبع",
+        "waypoints": [
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          },
+          {
+            "lat": 24,
+            "lng": 38.5,
+            "label": "Badr Junction"
+          },
+          {
+            "lat": 24.0895,
+            "lng": 38.0618,
+            "label": "Yanbu Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-069",
+      "plate": "ب ح خ 6590",
+      "driver": "بلال الراجحي",
+      "driverEn": "Bilal Al-Rajhi",
+      "phone": "+966501234069",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000069",
+      "standard_bfi": 46,
+      "measured_bfi": 43,
+      "industry_bfi": 48,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Tabuk → NEOM",
+        "nameAr": "تبوك → نيوم",
+        "waypoints": [
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Hub"
+          },
+          {
+            "lat": 28,
+            "lng": 35.5,
+            "label": "Coastal Road"
+          },
+          {
+            "lat": 27.95,
+            "lng": 35.3,
+            "label": "NEOM Gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-070",
+      "plate": "خ ه ث 2726",
+      "driver": "مازن الفقيه",
+      "driverEn": "Mazen Al-Faqeeh",
+      "phone": "+966501234070",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000070",
+      "standard_bfi": 37,
+      "measured_bfi": 35,
+      "industry_bfi": 39,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jubail → Dammam",
+        "nameAr": "الجبيل → الدمام",
+        "waypoints": [
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial"
+          },
+          {
+            "lat": 26.6,
+            "lng": 49.8,
+            "label": "Midway"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-071",
+      "plate": "ظ ط ي 9990",
+      "driver": "رضا الظفيري",
+      "driverEn": "Redha Al-Dhafiri",
+      "phone": "+966501234071",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000071",
+      "standard_bfi": 43,
+      "measured_bfi": 41,
+      "industry_bfi": 42,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Riyadh → Al Kharj",
+        "nameAr": "الرياض → الخرج",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh SE"
+          },
+          {
+            "lat": 24.2,
+            "lng": 47,
+            "label": "Highway"
+          },
+          {
+            "lat": 24.15,
+            "lng": 47.3,
+            "label": "Al Kharj Hub"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-072",
+      "plate": "ل ذ ط 9481",
+      "driver": "أنس السبيعي",
+      "driverEn": "Anas Al-Subaie",
+      "phone": "+966501234072",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000072",
+      "standard_bfi": 48,
+      "measured_bfi": 45,
+      "industry_bfi": 50,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Taif",
+        "nameAr": "جدة → الطائف",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah East"
+          },
+          {
+            "lat": 21.4,
+            "lng": 40,
+            "label": "Hada Pass"
+          },
+          {
+            "lat": 21.2703,
+            "lng": 40.4158,
+            "label": "Taif Gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-073",
+      "plate": "ص ب ش 7094",
+      "driver": "نواف البيشي",
+      "driverEn": "Nawaf Al-Bishi",
+      "phone": "+966501234073",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000073",
+      "standard_bfi": 34,
+      "measured_bfi": 32,
+      "industry_bfi": 39,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Dammam",
+        "nameAr": "الرياض → الدمام",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Rest Stop"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-074",
+      "plate": "ط ق ت 7868",
+      "driver": "حمد العتيبي",
+      "driverEn": "Hamad Al-Otaibi",
+      "phone": "+966501234074",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000074",
+      "standard_bfi": 38,
+      "measured_bfi": 36,
+      "industry_bfi": 43,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Mecca",
+        "nameAr": "جدة → مكة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Port"
+          },
+          {
+            "lat": 21.43,
+            "lng": 39.35,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-075",
+      "plate": "ز د و 7209",
+      "driver": "وائل الهلالي",
+      "driverEn": "Wael Al-Hilali",
+      "phone": "+966501234075",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000075",
+      "standard_bfi": 45,
+      "measured_bfi": 42,
+      "industry_bfi": 49,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Riyadh → Jeddah",
+        "nameAr": "الرياض → جدة",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Hub"
+          },
+          {
+            "lat": 23.8859,
+            "lng": 45.0792,
+            "label": "Al Dawadmi"
+          },
+          {
+            "lat": 22.3,
+            "lng": 42,
+            "label": "Taif Junction"
+          },
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-076",
+      "plate": "ظ ب س 1568",
+      "driver": "مشاري الحارثي",
+      "driverEn": "Mishari Al-Harthi",
+      "phone": "+966501234076",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000076",
+      "standard_bfi": 34,
+      "measured_bfi": 32,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Jubail",
+        "nameAr": "الدمام → الجبيل",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.8,
+            "lng": 49.95,
+            "label": "Ras Tanura"
+          },
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-077",
+      "plate": "ض ع ض 6456",
+      "driver": "هاني المقاطي",
+      "driverEn": "Hani Al-Muqati",
+      "phone": "+966501234077",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000077",
+      "standard_bfi": 40,
+      "measured_bfi": 38,
+      "industry_bfi": 42,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Qassim",
+        "nameAr": "الرياض → القصيم",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh North"
+          },
+          {
+            "lat": 25.5,
+            "lng": 46.1,
+            "label": "Majmaah"
+          },
+          {
+            "lat": 26.326,
+            "lng": 43.975,
+            "label": "Buraydah Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-078",
+      "plate": "و ج ج 7676",
+      "driver": "راكان المغذوي",
+      "driverEn": "Rakan Al-Mughdhawi",
+      "phone": "+966501234078",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000078",
+      "standard_bfi": 44,
+      "measured_bfi": 41,
+      "industry_bfi": 51,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Jeddah → Medina",
+        "nameAr": "جدة → المدينة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Hub"
+          },
+          {
+            "lat": 22.3,
+            "lng": 39.1,
+            "label": "Rabigh"
+          },
+          {
+            "lat": 23.5,
+            "lng": 39.5,
+            "label": "Yanbu Junction"
+          },
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-079",
+      "plate": "ع ط خ 3469",
+      "driver": "ياسر الشعلان",
+      "driverEn": "Yasser Al-Shaalan",
+      "phone": "+966501234079",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000079",
+      "standard_bfi": 34,
+      "measured_bfi": 32,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Khamis Mushait",
+        "nameAr": "الرياض → خميس مشيط",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh South"
+          },
+          {
+            "lat": 23,
+            "lng": 45.5,
+            "label": "Wadi Al-Dawasir"
+          },
+          {
+            "lat": 20.5,
+            "lng": 44,
+            "label": "Bishah"
+          },
+          {
+            "lat": 18.3065,
+            "lng": 42.7457,
+            "label": "Khamis Mushait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-080",
+      "plate": "ي ق ب 7353",
+      "driver": "نزار البلوي",
+      "driverEn": "Nizar Al-Balawi",
+      "phone": "+966501234080",
+      "language": "en",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000080",
+      "standard_bfi": 43,
+      "measured_bfi": 41,
+      "industry_bfi": 42,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Riyadh",
+        "nameAr": "الدمام → الرياض",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Hofuf"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-081",
+      "plate": "ن ز غ 4825",
+      "driver": "عاطف الوهيبي",
+      "driverEn": "Atef Al-Wahaibi",
+      "phone": "+966501234081",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000081",
+      "standard_bfi": 45,
+      "measured_bfi": 42,
+      "industry_bfi": 49,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Tabuk",
+        "nameAr": "الرياض → تبوك",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Central"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Hail Checkpoint"
+          },
+          {
+            "lat": 27.5,
+            "lng": 41.7,
+            "label": "Hail City"
+          },
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-082",
+      "plate": "ف ف د 7102",
+      "driver": "مشعل الشلاحي",
+      "driverEn": "Mishaal Al-Shalahi",
+      "phone": "+966501234082",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000082",
+      "standard_bfi": 36,
+      "measured_bfi": 34,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Jizan",
+        "nameAr": "جدة → جيزان",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah South"
+          },
+          {
+            "lat": 20,
+            "lng": 40.5,
+            "label": "Al Qunfudhah"
+          },
+          {
+            "lat": 18.5,
+            "lng": 41.5,
+            "label": "Sabya"
+          },
+          {
+            "lat": 16.8892,
+            "lng": 42.5611,
+            "label": "Jizan Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-083",
+      "plate": "ض ص ي 8372",
+      "driver": "شاكر البراك",
+      "driverEn": "Shaker Al-Barrak",
+      "phone": "+966501234083",
+      "language": "en",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000083",
+      "standard_bfi": 43,
+      "measured_bfi": 41,
+      "industry_bfi": 43,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Dammam → Hofuf",
+        "nameAr": "الدمام → الهفوف",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Gate"
+          },
+          {
+            "lat": 25.8,
+            "lng": 49.6,
+            "label": "Abqaiq"
+          },
+          {
+            "lat": 25.3484,
+            "lng": 49.5856,
+            "label": "Hofuf Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-084",
+      "plate": "غ و ن 9509",
+      "driver": "شبيب الكناني",
+      "driverEn": "Shabib Al-Kinani",
+      "phone": "+966501234084",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000084",
+      "standard_bfi": 44,
+      "measured_bfi": 41,
+      "industry_bfi": 47,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Hail",
+        "nameAr": "الرياض → حائل",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh NW"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Midpoint"
+          },
+          {
+            "lat": 27.5214,
+            "lng": 41.6909,
+            "label": "Hail Industrial"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-085",
+      "plate": "ه ف ظ 6171",
+      "driver": "كمال المولد",
+      "driverEn": "Kamal Al-Muwallad",
+      "phone": "+966501234085",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000085",
+      "standard_bfi": 36,
+      "measured_bfi": 34,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Mecca → Taif",
+        "nameAr": "مكة → الطائف",
+        "waypoints": [
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Gate"
+          },
+          {
+            "lat": 21.5,
+            "lng": 40.3,
+            "label": "Mountain Pass"
+          },
+          {
+            "lat": 21.2703,
+            "lng": 40.4158,
+            "label": "Taif City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-086",
+      "plate": "ش د ت 7499",
+      "driver": "جابر القثامي",
+      "driverEn": "Jaber Al-Qathami",
+      "phone": "+966501234086",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000086",
+      "standard_bfi": 38,
+      "measured_bfi": 36,
+      "industry_bfi": 43,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Medina → Yanbu",
+        "nameAr": "المدينة → ينبع",
+        "waypoints": [
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          },
+          {
+            "lat": 24,
+            "lng": 38.5,
+            "label": "Badr Junction"
+          },
+          {
+            "lat": 24.0895,
+            "lng": 38.0618,
+            "label": "Yanbu Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-087",
+      "plate": "ذ ذ ت 2561",
+      "driver": "شريف الروقي",
+      "driverEn": "Sherif Al-Rouqi",
+      "phone": "+966501234087",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000087",
+      "standard_bfi": 47,
+      "measured_bfi": 44,
+      "industry_bfi": 49,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Tabuk → NEOM",
+        "nameAr": "تبوك → نيوم",
+        "waypoints": [
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Hub"
+          },
+          {
+            "lat": 28,
+            "lng": 35.5,
+            "label": "Coastal Road"
+          },
+          {
+            "lat": 27.95,
+            "lng": 35.3,
+            "label": "NEOM Gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-088",
+      "plate": "ط ص س 8104",
+      "driver": "عصام المسعودي",
+      "driverEn": "Essam Al-Masoudi",
+      "phone": "+966501234088",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000088",
+      "standard_bfi": 33,
+      "measured_bfi": 31,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jubail → Dammam",
+        "nameAr": "الجبيل → الدمام",
+        "waypoints": [
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial"
+          },
+          {
+            "lat": 26.6,
+            "lng": 49.8,
+            "label": "Midway"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-089",
+      "plate": "ض ب ق 7136",
+      "driver": "هيثم المالكي",
+      "driverEn": "Haitham Al-Malki",
+      "phone": "+966501234089",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000089",
+      "standard_bfi": 41,
+      "measured_bfi": 39,
+      "industry_bfi": 44,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Al Kharj",
+        "nameAr": "الرياض → الخرج",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh SE"
+          },
+          {
+            "lat": 24.2,
+            "lng": 47,
+            "label": "Highway"
+          },
+          {
+            "lat": 24.15,
+            "lng": 47.3,
+            "label": "Al Kharj Hub"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-090",
+      "plate": "ق ح ه 5444",
+      "driver": "لؤي النمري",
+      "driverEn": "Louai Al-Namri",
+      "phone": "+966501234090",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000090",
+      "standard_bfi": 48,
+      "measured_bfi": 45,
+      "industry_bfi": 49,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Jeddah → Taif",
+        "nameAr": "جدة → الطائف",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah East"
+          },
+          {
+            "lat": 21.4,
+            "lng": 40,
+            "label": "Hada Pass"
+          },
+          {
+            "lat": 21.2703,
+            "lng": 40.4158,
+            "label": "Taif Gate"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-091",
+      "plate": "د ث غ 5682",
+      "driver": "فارس الهاجري",
+      "driverEn": "Fares Al-Hajri",
+      "phone": "+966501234091",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000091",
+      "standard_bfi": 36,
+      "measured_bfi": 34,
+      "industry_bfi": 38,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Riyadh → Dammam",
+        "nameAr": "الرياض → الدمام",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Rest Stop"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-092",
+      "plate": "أ ز ه 9061",
+      "driver": "عثمان الأحمدي",
+      "driverEn": "Othman Al-Ahmadi",
+      "phone": "+966501234092",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000092",
+      "standard_bfi": 39,
+      "measured_bfi": 37,
+      "industry_bfi": 44,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Jeddah → Mecca",
+        "nameAr": "جدة → مكة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Port"
+          },
+          {
+            "lat": 21.43,
+            "lng": 39.35,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 21.4225,
+            "lng": 39.8262,
+            "label": "Mecca Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-093",
+      "plate": "س د ك 5302",
+      "driver": "عماد الحمدان",
+      "driverEn": "Emad Al-Hamdan",
+      "phone": "+966501234093",
+      "language": "en",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000093",
+      "standard_bfi": 47,
+      "measured_bfi": 44,
+      "industry_bfi": 47,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Jeddah",
+        "nameAr": "الرياض → جدة",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Hub"
+          },
+          {
+            "lat": 23.8859,
+            "lng": 45.0792,
+            "label": "Al Dawadmi"
+          },
+          {
+            "lat": 22.3,
+            "lng": 42,
+            "label": "Taif Junction"
+          },
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-094",
+      "plate": "ح ش ت 5873",
+      "driver": "خليل اليامي",
+      "driverEn": "Khalil Al-Yami",
+      "phone": "+966501234094",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000094",
+      "standard_bfi": 36,
+      "measured_bfi": 34,
+      "industry_bfi": 38,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Dammam → Jubail",
+        "nameAr": "الدمام → الجبيل",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Industrial"
+          },
+          {
+            "lat": 26.8,
+            "lng": 49.95,
+            "label": "Ras Tanura"
+          },
+          {
+            "lat": 27.0046,
+            "lng": 49.6225,
+            "label": "Jubail Industrial City"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-095",
+      "plate": "ع ط ف 7662",
+      "driver": "وليد الكعبي",
+      "driverEn": "Waleed Al-Kaabi",
+      "phone": "+966501234095",
+      "language": "en",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000095",
+      "standard_bfi": 38,
+      "measured_bfi": 36,
+      "industry_bfi": 44,
+      "baseline_mode": "silent",
+      "route": {
+        "name": "Riyadh → Qassim",
+        "nameAr": "الرياض → القصيم",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh North"
+          },
+          {
+            "lat": 25.5,
+            "lng": 46.1,
+            "label": "Majmaah"
+          },
+          {
+            "lat": 26.326,
+            "lng": 43.975,
+            "label": "Buraydah Market"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-096",
+      "plate": "م س ح 3828",
+      "driver": "ثامر القرني",
+      "driverEn": "Thamer Al-Qarni",
+      "phone": "+966501234096",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000096",
+      "standard_bfi": 47,
+      "measured_bfi": 44,
+      "industry_bfi": 48,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Medina",
+        "nameAr": "جدة → المدينة",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah Hub"
+          },
+          {
+            "lat": 22.3,
+            "lng": 39.1,
+            "label": "Rabigh"
+          },
+          {
+            "lat": 23.5,
+            "lng": 39.5,
+            "label": "Yanbu Junction"
+          },
+          {
+            "lat": 24.4539,
+            "lng": 39.6142,
+            "label": "Medina Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-097",
+      "plate": "أ د ن 5209",
+      "driver": "عوض السويلم",
+      "driverEn": "Awad Al-Suwailem",
+      "phone": "+966501234097",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000097",
+      "standard_bfi": 37,
+      "measured_bfi": 35,
+      "industry_bfi": 37,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Khamis Mushait",
+        "nameAr": "الرياض → خميس مشيط",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh South"
+          },
+          {
+            "lat": 23,
+            "lng": 45.5,
+            "label": "Wadi Al-Dawasir"
+          },
+          {
+            "lat": 20.5,
+            "lng": 44,
+            "label": "Bishah"
+          },
+          {
+            "lat": 18.3065,
+            "lng": 42.7457,
+            "label": "Khamis Mushait"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-098",
+      "plate": "ل أ ج 1527",
+      "driver": "حسن النعيمي",
+      "driverEn": "Hassan Al-Nuaimi",
+      "phone": "+966501234098",
+      "language": "ar",
+      "vehicle_class": "Tanker",
+      "device_imei": "860000000000098",
+      "standard_bfi": 38,
+      "measured_bfi": 36,
+      "industry_bfi": 43,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Dammam → Riyadh",
+        "nameAr": "الدمام → الرياض",
+        "waypoints": [
+          {
+            "lat": 26.3927,
+            "lng": 49.9777,
+            "label": "Dammam Port"
+          },
+          {
+            "lat": 25.5,
+            "lng": 49,
+            "label": "Hofuf"
+          },
+          {
+            "lat": 24.8,
+            "lng": 47.2,
+            "label": "Highway Junction"
+          },
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Warehouse"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-099",
+      "plate": "ي ث ل 4286",
+      "driver": "مطلق المري",
+      "driverEn": "Mutlaq Al-Marri",
+      "phone": "+966501234099",
+      "language": "ar",
+      "vehicle_class": "Refrigerated",
+      "device_imei": "860000000000099",
+      "standard_bfi": 44,
+      "measured_bfi": 41,
+      "industry_bfi": 48,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Riyadh → Tabuk",
+        "nameAr": "الرياض → تبوك",
+        "waypoints": [
+          {
+            "lat": 24.7136,
+            "lng": 46.6753,
+            "label": "Riyadh Central"
+          },
+          {
+            "lat": 25.8,
+            "lng": 44.5,
+            "label": "Hail Checkpoint"
+          },
+          {
+            "lat": 27.5,
+            "lng": 41.7,
+            "label": "Hail City"
+          },
+          {
+            "lat": 28.3838,
+            "lng": 36.555,
+            "label": "Tabuk Depot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "TR-100",
+      "plate": "غ ف ل 9606",
+      "driver": "نايف الخزاعي",
+      "driverEn": "Naif Al-Khuzai",
+      "phone": "+966501234100",
+      "language": "ar",
+      "vehicle_class": "Heavy",
+      "device_imei": "860000000000100",
+      "standard_bfi": 35,
+      "measured_bfi": 33,
+      "industry_bfi": 38,
+      "baseline_mode": "active",
+      "route": {
+        "name": "Jeddah → Jizan",
+        "nameAr": "جدة → جيزان",
+        "waypoints": [
+          {
+            "lat": 21.4858,
+            "lng": 39.1925,
+            "label": "Jeddah South"
+          },
+          {
+            "lat": 20,
+            "lng": 40.5,
+            "label": "Al Qunfudhah"
+          },
+          {
+            "lat": 18.5,
+            "lng": 41.5,
+            "label": "Sabya"
+          },
+          {
+            "lat": 16.8892,
+            "lng": 42.5611,
+            "label": "Jizan Port"
+          }
+        ]
+      }
+    }
+  ],
+  "loadingZones": [
+    {
+      "name": "Riyadh Warehouse",
+      "lat": 24.7136,
+      "lng": 46.6753,
+      "radiusKm": 0.5
+    },
+    {
+      "name": "Dammam Port",
+      "lat": 26.3927,
+      "lng": 49.9777,
+      "radiusKm": 1
+    },
+    {
+      "name": "Dammam Industrial",
+      "lat": 25.5,
+      "lng": 49,
+      "radiusKm": 0.5
+    },
+    {
+      "name": "Jeddah Port",
+      "lat": 21.4858,
+      "lng": 39.1925,
+      "radiusKm": 1
+    },
+    {
+      "name": "Mecca Warehouse",
+      "lat": 21.4225,
+      "lng": 39.8262,
+      "radiusKm": 0.5
+    },
+    {
+      "name": "Jubail Industrial City",
+      "lat": 27.0046,
+      "lng": 49.6225,
+      "radiusKm": 1
+    },
+    {
+      "name": "Buraydah Market",
+      "lat": 26.326,
+      "lng": 43.975,
+      "radiusKm": 0.5
+    },
+    {
+      "name": "Medina Depot",
+      "lat": 24.4539,
+      "lng": 39.6142,
+      "radiusKm": 0.5
+    },
+    {
+      "name": "Tabuk Depot",
+      "lat": 28.3838,
+      "lng": 36.555,
+      "radiusKm": 0.5
+    },
+    {
+      "name": "Jizan Port",
+      "lat": 16.8892,
+      "lng": 42.5611,
+      "radiusKm": 1
+    },
+    {
+      "name": "Hofuf Market",
+      "lat": 25.3484,
+      "lng": 49.5856,
+      "radiusKm": 0.5
+    },
+    {
+      "name": "Hail Industrial",
+      "lat": 27.5214,
+      "lng": 41.6909,
+      "radiusKm": 0.5
+    },
+    {
+      "name": "Taif City",
+      "lat": 21.2703,
+      "lng": 40.4158,
+      "radiusKm": 0.5
+    },
+    {
+      "name": "Yanbu Port",
+      "lat": 24.0895,
+      "lng": 38.0618,
+      "radiusKm": 1
+    },
+    {
+      "name": "NEOM Gate",
+      "lat": 27.95,
+      "lng": 35.3,
+      "radiusKm": 1
+    },
+    {
+      "name": "Al Kharj Hub",
+      "lat": 24.15,
+      "lng": 47.3,
+      "radiusKm": 0.5
+    }
+  ]
+}

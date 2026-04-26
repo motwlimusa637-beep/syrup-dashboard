@@ -1,0 +1,18 @@
+2026/04/19-11:07:35.734 30759 Reusing MANIFEST /Users/apple/fuel-monitor/.wwebjs_auth/session/Default/Local Storage/leveldb/MANIFEST-000001
+2026/04/19-11:07:35.737 30759 Recovering log #32
+2026/04/19-11:07:35.737 30759 Reusing old log /Users/apple/fuel-monitor/.wwebjs_auth/session/Default/Local Storage/leveldb/000032.log 
+2026/04/21-23:41:35.231 3075c Level-0 table #36: started
+2026/04/21-23:41:35.241 3075c Level-0 table #36: 10418 bytes OK
+2026/04/21-23:41:35.245 3075c Delete type=0 #32
+2026/04/25-13:54:10.696 3075c Level-0 table #38: started
+2026/04/25-13:54:10.710 3075c Level-0 table #38: 9884 bytes OK
+2026/04/25-13:54:10.715 3075c Delete type=0 #35
+2026/04/25-13:54:10.720 30759 Compacting 4@0 + 1@1 files
+2026/04/25-13:54:10.726 30759 Generated table #39@0: 50 keys, 2065 bytes
+2026/04/25-13:54:10.726 30759 Compacted 4@0 + 1@1 files => 2065 bytes
+2026/04/25-13:54:10.727 30759 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/04/25-13:54:10.728 30759 Delete type=2 #29
+2026/04/25-13:54:10.728 30759 Delete type=2 #38
+2026/04/25-13:54:10.728 30759 Delete type=2 #36
+2026/04/25-13:54:10.728 30759 Delete type=2 #33
+2026/04/25-13:54:10.728 30759 Delete type=2 #31
