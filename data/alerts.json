@@ -1,33 +1,5 @@
 [
   {
-    "id": "alert-1777182507842-TR-016",
-    "truckId": "TR-016",
-    "driver": "رائد العقيلي",
-    "driverEn": "Raed Al-Aqeeli",
-    "phone": "+966501234016",
-    "severity": "urgent",
-    "message": "⚠️ عاجل: رائد العقيلي، TR-016 متوقفة 6 د! إجمالي هدر اليوم: 2.11 ر.س. مطلوب إجراء فوري.",
-    "reasoning": "Idle 6min, urgent level (fallback logic)",
-    "suggestedAction": "Switch off engine",
-    "timestamp": "2026-04-26T05:48:27.842Z",
-    "delivered": false,
-    "method": "log"
-  },
-  {
-    "id": "alert-1777182507844-TR-017",
-    "truckId": "TR-017",
-    "driver": "عمار العيسى",
-    "driverEn": "Ammar Al-Eisa",
-    "phone": "+966501234017",
-    "severity": "urgent",
-    "message": "⚠️ عاجل: عمار العيسى، TR-017 متوقفة 8 د! إجمالي هدر اليوم: 1.87 ر.س. مطلوب إجراء فوري.",
-    "reasoning": "Idle 8min, urgent level (fallback logic)",
-    "suggestedAction": "Switch off engine",
-    "timestamp": "2026-04-26T05:48:27.844Z",
-    "delivered": false,
-    "method": "log"
-  },
-  {
     "id": "alert-1777182507846-TR-019",
     "truckId": "TR-019",
     "driver": "حمود السيف",
@@ -6996,6 +6968,34 @@
     "reasoning": "Idle 2min, urgent level (fallback logic)",
     "suggestedAction": "Resume driving or turn off engine",
     "timestamp": "2026-04-26T10:00:52.368Z",
+    "delivered": false,
+    "method": "log"
+  },
+  {
+    "id": "alert-1777197698363-TR-096",
+    "truckId": "TR-096",
+    "driver": "ثامر القرني",
+    "driverEn": "Thamer Al-Qarni",
+    "phone": "+966501234096",
+    "severity": "urgent",
+    "message": "⚠️ عاجل: ثامر القرني، TR-096 متوقفة 2 د! إجمالي هدر اليوم: 6.14 ر.س. مطلوب إجراء فوري.",
+    "reasoning": "Idle 2min, urgent level (fallback logic)",
+    "suggestedAction": "Resume driving or turn off engine",
+    "timestamp": "2026-04-26T10:01:38.363Z",
+    "delivered": false,
+    "method": "log"
+  },
+  {
+    "id": "alert-1777197706372-TR-038",
+    "truckId": "TR-038",
+    "driver": "داوود البشري",
+    "driverEn": "Dawood Al-Bishri",
+    "phone": "+966501234038",
+    "severity": "urgent",
+    "message": "⚠️ عاجل: داوود البشري، TR-038 متوقفة 2 د! إجمالي هدر اليوم: 5.98 ر.س. مطلوب إجراء فوري.",
+    "reasoning": "Idle 2min, urgent level (fallback logic)",
+    "suggestedAction": "Resume driving or turn off engine",
+    "timestamp": "2026-04-26T10:01:46.372Z",
     "delivered": false,
     "method": "log"
   }

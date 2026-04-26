@@ -3,9 +3,9 @@
   "stats": {
     "TR-001": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5234,
-      "fuelWastedLiters": 3.261505555555549,
-      "costSAR": 5.84,
+      "idleTimeSeconds": 5252,
+      "fuelWastedLiters": 3.2719277777777713,
+      "costSAR": 5.86,
       "alertCount": 23
     },
     "TR-002": {
@@ -31,37 +31,37 @@
     },
     "TR-005": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 6040,
-      "fuelWastedLiters": 3.7986722222222173,
+      "idleTimeSeconds": 6044,
+      "fuelWastedLiters": 3.801161111111106,
       "costSAR": 6.8,
       "alertCount": 24
     },
     "TR-006": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4116,
-      "fuelWastedLiters": 2.588899999999989,
-      "costSAR": 4.63,
+      "idleTimeSeconds": 4118,
+      "fuelWastedLiters": 2.590438888888878,
+      "costSAR": 4.64,
       "alertCount": 18
     },
     "TR-007": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5894,
-      "fuelWastedLiters": 3.7535999999999983,
-      "costSAR": 6.72,
+      "idleTimeSeconds": 5930,
+      "fuelWastedLiters": 3.77886111111111,
+      "costSAR": 6.76,
       "alertCount": 19
     },
     "TR-008": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4972,
-      "fuelWastedLiters": 3.1683944444444436,
-      "costSAR": 5.67,
+      "idleTimeSeconds": 5008,
+      "fuelWastedLiters": 3.189616666666666,
+      "costSAR": 5.71,
       "alertCount": 19
     },
     "TR-009": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5996,
-      "fuelWastedLiters": 3.85518333333334,
-      "costSAR": 6.9,
+      "idleTimeSeconds": 6032,
+      "fuelWastedLiters": 3.882061111111117,
+      "costSAR": 6.95,
       "alertCount": 21
     },
     "TR-010": {
@@ -87,9 +87,9 @@
     },
     "TR-013": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5938,
-      "fuelWastedLiters": 3.836472222222213,
-      "costSAR": 6.87,
+      "idleTimeSeconds": 5964,
+      "fuelWastedLiters": 3.8507611111111024,
+      "costSAR": 6.89,
       "alertCount": 23
     },
     "TR-014": {
@@ -108,16 +108,16 @@
     },
     "TR-016": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5600,
-      "fuelWastedLiters": 3.4706722222222175,
-      "costSAR": 6.21,
+      "idleTimeSeconds": 5636,
+      "fuelWastedLiters": 3.4924222222222174,
+      "costSAR": 6.25,
       "alertCount": 22
     },
     "TR-017": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4852,
-      "fuelWastedLiters": 3.093488888888891,
-      "costSAR": 5.54,
+      "idleTimeSeconds": 4888,
+      "fuelWastedLiters": 3.122744444444447,
+      "costSAR": 5.59,
       "alertCount": 19
     },
     "TR-018": {
@@ -129,8 +129,8 @@
     },
     "TR-019": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5264,
-      "fuelWastedLiters": 3.2729555555555496,
+      "idleTimeSeconds": 5266,
+      "fuelWastedLiters": 3.2741833333333275,
       "costSAR": 5.86,
       "alertCount": 18
     },
@@ -143,16 +143,16 @@
     },
     "TR-021": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5462,
-      "fuelWastedLiters": 3.379599999999998,
-      "costSAR": 6.05,
+      "idleTimeSeconds": 5470,
+      "fuelWastedLiters": 3.3851111111111094,
+      "costSAR": 6.06,
       "alertCount": 21
     },
     "TR-022": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5182,
-      "fuelWastedLiters": 3.3007500000000056,
-      "costSAR": 5.91,
+      "idleTimeSeconds": 5218,
+      "fuelWastedLiters": 3.320544444444449,
+      "costSAR": 5.94,
       "alertCount": 18
     },
     "TR-023": {
@@ -164,9 +164,9 @@
     },
     "TR-024": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4684,
-      "fuelWastedLiters": 2.9172277777777755,
-      "costSAR": 5.22,
+      "idleTimeSeconds": 4720,
+      "fuelWastedLiters": 2.9386222222222202,
+      "costSAR": 5.26,
       "alertCount": 22
     },
     "TR-025": {
@@ -178,9 +178,9 @@
     },
     "TR-026": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 3846,
-      "fuelWastedLiters": 2.4304277777777785,
-      "costSAR": 4.35,
+      "idleTimeSeconds": 3850,
+      "fuelWastedLiters": 2.4331388888888896,
+      "costSAR": 4.36,
       "alertCount": 17
     },
     "TR-027": {
@@ -199,9 +199,9 @@
     },
     "TR-029": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5590,
-      "fuelWastedLiters": 3.563477777777782,
-      "costSAR": 6.38,
+      "idleTimeSeconds": 5626,
+      "fuelWastedLiters": 3.5907166666666708,
+      "costSAR": 6.43,
       "alertCount": 22
     },
     "TR-030": {
@@ -220,9 +220,9 @@
     },
     "TR-032": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4414,
-      "fuelWastedLiters": 2.822322222222229,
-      "costSAR": 5.05,
+      "idleTimeSeconds": 4434,
+      "fuelWastedLiters": 2.8374444444444507,
+      "costSAR": 5.08,
       "alertCount": 20
     },
     "TR-033": {
@@ -234,51 +234,51 @@
     },
     "TR-034": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5002,
-      "fuelWastedLiters": 3.203533333333326,
-      "costSAR": 5.73,
+      "idleTimeSeconds": 5038,
+      "fuelWastedLiters": 3.2233999999999927,
+      "costSAR": 5.77,
       "alertCount": 18
     },
     "TR-035": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5262,
-      "fuelWastedLiters": 3.4048666666666625,
-      "costSAR": 6.09,
+      "idleTimeSeconds": 5294,
+      "fuelWastedLiters": 3.4223222222222187,
+      "costSAR": 6.13,
       "alertCount": 15
     },
     "TR-036": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5014,
-      "fuelWastedLiters": 3.1901055555555624,
-      "costSAR": 5.71,
+      "idleTimeSeconds": 5050,
+      "fuelWastedLiters": 3.212555555555563,
+      "costSAR": 5.75,
       "alertCount": 16
     },
     "TR-037": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4758,
-      "fuelWastedLiters": 2.960027777777775,
+      "idleTimeSeconds": 4760,
+      "fuelWastedLiters": 2.9613444444444417,
       "costSAR": 5.3,
       "alertCount": 17
     },
     "TR-038": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5206,
-      "fuelWastedLiters": 3.3319499999999973,
-      "costSAR": 5.96,
-      "alertCount": 21
+      "idleTimeSeconds": 5242,
+      "fuelWastedLiters": 3.351899999999998,
+      "costSAR": 6,
+      "alertCount": 22
     },
     "TR-039": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5310,
-      "fuelWastedLiters": 3.424522222222218,
-      "costSAR": 6.13,
+      "idleTimeSeconds": 5334,
+      "fuelWastedLiters": 3.43894444444444,
+      "costSAR": 6.16,
       "alertCount": 24
     },
     "TR-040": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4690,
-      "fuelWastedLiters": 2.8894333333333355,
-      "costSAR": 5.17,
+      "idleTimeSeconds": 4726,
+      "fuelWastedLiters": 2.909000000000002,
+      "costSAR": 5.21,
       "alertCount": 20
     },
     "TR-041": {
@@ -297,15 +297,15 @@
     },
     "TR-043": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5644,
-      "fuelWastedLiters": 3.5776222222222214,
-      "costSAR": 6.4,
+      "idleTimeSeconds": 5650,
+      "fuelWastedLiters": 3.581394444444444,
+      "costSAR": 6.41,
       "alertCount": 25
     },
     "TR-044": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5206,
-      "fuelWastedLiters": 3.2666944444444432,
+      "idleTimeSeconds": 5210,
+      "fuelWastedLiters": 3.268994444444443,
       "costSAR": 5.85,
       "alertCount": 22
     },
@@ -339,9 +339,9 @@
     },
     "TR-049": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5632,
-      "fuelWastedLiters": 3.5642333333333367,
-      "costSAR": 6.38,
+      "idleTimeSeconds": 5666,
+      "fuelWastedLiters": 3.583388888888892,
+      "costSAR": 6.41,
       "alertCount": 20
     },
     "TR-050": {
@@ -353,44 +353,44 @@
     },
     "TR-051": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5258,
-      "fuelWastedLiters": 3.2832222222222263,
-      "costSAR": 5.88,
+      "idleTimeSeconds": 5294,
+      "fuelWastedLiters": 3.3070500000000034,
+      "costSAR": 5.92,
       "alertCount": 16
     },
     "TR-052": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 6390,
-      "fuelWastedLiters": 3.9063499999999975,
-      "costSAR": 6.99,
+      "idleTimeSeconds": 6424,
+      "fuelWastedLiters": 3.9266333333333314,
+      "costSAR": 7.03,
       "alertCount": 19
     },
     "TR-053": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5210,
-      "fuelWastedLiters": 3.3227055555555545,
-      "costSAR": 5.95,
+      "idleTimeSeconds": 5246,
+      "fuelWastedLiters": 3.3486388888888885,
+      "costSAR": 5.99,
       "alertCount": 19
     },
     "TR-054": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4964,
-      "fuelWastedLiters": 3.0900833333333315,
-      "costSAR": 5.53,
+      "idleTimeSeconds": 5000,
+      "fuelWastedLiters": 3.109666666666665,
+      "costSAR": 5.57,
       "alertCount": 18
     },
     "TR-055": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4706,
-      "fuelWastedLiters": 2.943094444444452,
-      "costSAR": 5.27,
+      "idleTimeSeconds": 4742,
+      "fuelWastedLiters": 2.962633333333341,
+      "costSAR": 5.3,
       "alertCount": 20
     },
     "TR-056": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5032,
-      "fuelWastedLiters": 3.102216666666676,
-      "costSAR": 5.55,
+      "idleTimeSeconds": 5068,
+      "fuelWastedLiters": 3.123877777777787,
+      "costSAR": 5.59,
       "alertCount": 22
     },
     "TR-057": {
@@ -430,16 +430,16 @@
     },
     "TR-062": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5412,
-      "fuelWastedLiters": 3.356177777777778,
-      "costSAR": 6.01,
+      "idleTimeSeconds": 5448,
+      "fuelWastedLiters": 3.3758777777777778,
+      "costSAR": 6.04,
       "alertCount": 17
     },
     "TR-063": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5270,
-      "fuelWastedLiters": 3.3580222222222256,
-      "costSAR": 6.01,
+      "idleTimeSeconds": 5292,
+      "fuelWastedLiters": 3.3742777777777815,
+      "costSAR": 6.04,
       "alertCount": 17
     },
     "TR-064": {
@@ -458,23 +458,23 @@
     },
     "TR-066": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5560,
-      "fuelWastedLiters": 3.5295777777777744,
+      "idleTimeSeconds": 5562,
+      "fuelWastedLiters": 3.5309388888888855,
       "costSAR": 6.32,
       "alertCount": 20
     },
     "TR-067": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4974,
-      "fuelWastedLiters": 3.1965500000000007,
-      "costSAR": 5.72,
+      "idleTimeSeconds": 5000,
+      "fuelWastedLiters": 3.2125777777777786,
+      "costSAR": 5.75,
       "alertCount": 17
     },
     "TR-068": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5022,
-      "fuelWastedLiters": 3.15516666666667,
-      "costSAR": 5.65,
+      "idleTimeSeconds": 5058,
+      "fuelWastedLiters": 3.1757722222222267,
+      "costSAR": 5.68,
       "alertCount": 17
     },
     "TR-069": {
@@ -486,16 +486,16 @@
     },
     "TR-070": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5694,
-      "fuelWastedLiters": 3.695466666666666,
-      "costSAR": 6.61,
+      "idleTimeSeconds": 5726,
+      "fuelWastedLiters": 3.714505555555555,
+      "costSAR": 6.65,
       "alertCount": 22
     },
     "TR-071": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4824,
-      "fuelWastedLiters": 3.0348500000000036,
-      "costSAR": 5.43,
+      "idleTimeSeconds": 4840,
+      "fuelWastedLiters": 3.043177777777781,
+      "costSAR": 5.45,
       "alertCount": 18
     },
     "TR-072": {
@@ -521,23 +521,23 @@
     },
     "TR-075": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5046,
-      "fuelWastedLiters": 3.2623111111111154,
-      "costSAR": 5.84,
+      "idleTimeSeconds": 5068,
+      "fuelWastedLiters": 3.2758388888888925,
+      "costSAR": 5.86,
       "alertCount": 20
     },
     "TR-076": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5000,
-      "fuelWastedLiters": 3.1421833333333327,
-      "costSAR": 5.62,
+      "idleTimeSeconds": 5014,
+      "fuelWastedLiters": 3.1526499999999995,
+      "costSAR": 5.64,
       "alertCount": 21
     },
     "TR-077": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5182,
-      "fuelWastedLiters": 3.29268333333333,
-      "costSAR": 5.89,
+      "idleTimeSeconds": 5214,
+      "fuelWastedLiters": 3.311261111111108,
+      "costSAR": 5.93,
       "alertCount": 17
     },
     "TR-078": {
@@ -549,9 +549,9 @@
     },
     "TR-079": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5346,
-      "fuelWastedLiters": 3.4361333333333293,
-      "costSAR": 6.15,
+      "idleTimeSeconds": 5362,
+      "fuelWastedLiters": 3.4451166666666633,
+      "costSAR": 6.17,
       "alertCount": 22
     },
     "TR-080": {
@@ -563,16 +563,16 @@
     },
     "TR-081": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5126,
-      "fuelWastedLiters": 3.365872222222224,
-      "costSAR": 6.02,
+      "idleTimeSeconds": 5162,
+      "fuelWastedLiters": 3.388066666666668,
+      "costSAR": 6.06,
       "alertCount": 20
     },
     "TR-082": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5164,
-      "fuelWastedLiters": 3.3109055555555544,
-      "costSAR": 5.93,
+      "idleTimeSeconds": 5178,
+      "fuelWastedLiters": 3.31931111111111,
+      "costSAR": 5.94,
       "alertCount": 16
     },
     "TR-083": {
@@ -584,22 +584,22 @@
     },
     "TR-084": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5124,
-      "fuelWastedLiters": 3.1808111111111166,
-      "costSAR": 5.69,
+      "idleTimeSeconds": 5146,
+      "fuelWastedLiters": 3.1979500000000063,
+      "costSAR": 5.72,
       "alertCount": 17
     },
     "TR-085": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5502,
-      "fuelWastedLiters": 3.4912055555555526,
-      "costSAR": 6.25,
+      "idleTimeSeconds": 5538,
+      "fuelWastedLiters": 3.512794444444442,
+      "costSAR": 6.29,
       "alertCount": 22
     },
     "TR-086": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5092,
-      "fuelWastedLiters": 3.250105555555563,
+      "idleTimeSeconds": 5094,
+      "fuelWastedLiters": 3.2514111111111186,
       "costSAR": 5.82,
       "alertCount": 22
     },
@@ -612,9 +612,9 @@
     },
     "TR-088": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4856,
-      "fuelWastedLiters": 3.048399999999995,
-      "costSAR": 5.46,
+      "idleTimeSeconds": 4880,
+      "fuelWastedLiters": 3.063005555555551,
+      "costSAR": 5.48,
       "alertCount": 17
     },
     "TR-089": {
@@ -626,9 +626,9 @@
     },
     "TR-090": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4870,
-      "fuelWastedLiters": 3.1250611111111124,
-      "costSAR": 5.59,
+      "idleTimeSeconds": 4886,
+      "fuelWastedLiters": 3.1371388888888903,
+      "costSAR": 5.62,
       "alertCount": 20
     },
     "TR-091": {
@@ -647,16 +647,16 @@
     },
     "TR-093": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4846,
-      "fuelWastedLiters": 3.0539666666666587,
-      "costSAR": 5.47,
+      "idleTimeSeconds": 4854,
+      "fuelWastedLiters": 3.059594444444436,
+      "costSAR": 5.48,
       "alertCount": 21
     },
     "TR-094": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5378,
-      "fuelWastedLiters": 3.349883333333335,
-      "costSAR": 6,
+      "idleTimeSeconds": 5392,
+      "fuelWastedLiters": 3.3592388888888904,
+      "costSAR": 6.01,
       "alertCount": 18
     },
     "TR-095": {
@@ -668,30 +668,30 @@
     },
     "TR-096": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 5454,
-      "fuelWastedLiters": 3.4292499999999966,
-      "costSAR": 6.14,
-      "alertCount": 23
+      "idleTimeSeconds": 5484,
+      "fuelWastedLiters": 3.4453055555555525,
+      "costSAR": 6.17,
+      "alertCount": 24
     },
     "TR-097": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4480,
-      "fuelWastedLiters": 2.8239888888888913,
-      "costSAR": 5.05,
+      "idleTimeSeconds": 4492,
+      "fuelWastedLiters": 2.830355555555558,
+      "costSAR": 5.07,
       "alertCount": 18
     },
     "TR-098": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4908,
-      "fuelWastedLiters": 3.0929777777777767,
-      "costSAR": 5.54,
+      "idleTimeSeconds": 4944,
+      "fuelWastedLiters": 3.1142166666666657,
+      "costSAR": 5.57,
       "alertCount": 20
     },
     "TR-099": {
       "date": "2026-04-26",
-      "idleTimeSeconds": 4826,
-      "fuelWastedLiters": 3.1110888888888835,
-      "costSAR": 5.57,
+      "idleTimeSeconds": 4848,
+      "fuelWastedLiters": 3.1257388888888835,
+      "costSAR": 5.6,
       "alertCount": 17
     },
     "TR-100": {
